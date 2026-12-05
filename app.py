@@ -46,5 +46,6 @@ def predict():
     })
 
 if __name__ == "__main__":
-    print("http://localhost:5000")
-    app.run(debug=False)
+    port = 5101
+    print(f"http://localhost:{port}")
+    app.run(host="127.0.0.1", port=port, debug=False)
