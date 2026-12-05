@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #333;
+    color: #fff;
+    padding: 40px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    margin-top: 20px;
+    gap: 40px;
+}
+
+.canvas-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+canvas {
+    border: 1px solid #555;
+    background: white;
+    cursor: crosshair;
+    display: block;
+    touch-action: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+button {
+    padding: 10px;
+    background: #555;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #666;
+}
+
+.preview {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: #aaa;
+}
+
+.preview img {
+    width: 64px;
+    height: 64px;
+    background: #000;
+    border: 1px solid #555;
+    image-rendering: pixelated;
+}
+
+.predictions {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 5px;
+}
+
+.pred-row {
+    display: grid;
+    grid-template-columns: 60px 1fr 60px;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.pred-char {
+    font-size: 40px;
+    text-align: center;
+    line-height: 1;
+}
+
+.pred-row.best .pred-char {
+    color: #fff;
+}
+
+.pred-row:not(.best) .pred-char {
+    color: #bbb;
+}
+
+.pred-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.pred-details {
+    font-size: 12px;
+    color: #aaa;
+    min-height: 14px;
+}
+
+.pred-bar-bg {
+    height: 20px;
+    background: #555;
+    position: relative;
+}
+
+.pred-bar {
+    height: 100%;
+    background: #888;
+    transition: width 0.5s ease;
+}
+
+.pred-row.best .pred-bar {
+    background: #bbb;
+}
+
+.pred-value {
+    text-align: right;
+    font-family: monospace;
+}

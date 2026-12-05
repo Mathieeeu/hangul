@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathieeeu - 한글 CNN</title>
+    <link rel="icon" href="data:,">
+
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>한글 CNN</h1>
+        <p>Dessine UNE syllabe coréenne (ex: 한, 글, 닭…) :</p>
+        <div class="content">
+            <div class="canvas-section">
+                <canvas id="canvas" width="280" height="280"></canvas>
+                <div class="buttons">
+                    <button onclick="clearCanvas()">Effacer</button>
+                    <button id="pause-btn" onclick="togglePause()">Pause</button>
+                </div>
+                <div class="preview">
+                    <img id="preview" alt="">
+                    <span>ce que voit le réseau (64x64)</span>
+                </div>
+            </div>
+
+            <div class="predictions" id="predictions">
+                <!-- généré par js -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
